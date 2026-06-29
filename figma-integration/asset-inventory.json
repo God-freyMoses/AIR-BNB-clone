@@ -1,0 +1,72 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-06-29T12:00:00Z",
+  "figmaFile": {
+    "key": "BR5wBtTc3VPFiuvyYS1zN9",
+    "name": "Airbnb - Home, Search, and Listing Pages",
+    "version": "v1.0"
+  },
+  "designTokens": {
+    "colors": {
+      "primary": {
+        "airbnbRed": "#CC2D4A",
+        "airbnbPink": "#FF385C",
+        "blue": "#4153F5"
+      },
+      "neutral": {
+        "black": "#000000",
+        "white": "#FFFFFF",
+        "gray50": "#F9FAFB",
+        "gray200": "#E5E7EB",
+        "gray400": "#C8C8C8"
+      },
+      "text": {
+        "primary": "#000000",
+        "secondary": "#717171",
+        "link": "#4153F5"
+      }
+    },
+    "typography": {
+      "fontFamily": "Inter",
+      "styles": {
+        "textSmMedium": {
+          "fontWeight": 500,
+          "fontSize": 14,
+          "lineHeight": "20px"
+        },
+        "textBaseRegular": {
+          "fontWeight": 400,
+          "fontSize": 16,
+          "lineHeight": "24px"
+        },
+        "text3xlMedium": {
+          "fontWeight": 500,
+          "fontSize": 30,
+          "lineHeight": "40px"
+        }
+      }
+    },
+    "shadows": {
+      "shadowBase": "0px 1px 2px 0px rgba(31, 41, 55, 0.08)",
+      "shadowMd": "0px 4px 6px 0px rgba(31, 41, 55, 0.1), 0px 2px 4px 0px rgba(31, 41, 55, 0.06)"
+    },
+    "border": {
+      "borderBottom": "inset 0px -1px 0px 0px rgba(243, 244, 246, 1)"
+    }
+  },
+  "assets": {
+    "icons": [],
+    "images": [],
+    "logos": [],
+    "uiComponents": []
+  },
+  "extractionConfig": {
+    "outputDir": "client/src/assets/figma",
+    "formats": {
+      "icons": { "format": "svg", "scale": 1 },
+      "images": { "format": "png", "scale": 2 },
+      "logos": { "format": "svg", "scale": 1 }
+    },
+    "quality": 90
+  }
+}
