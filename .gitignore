@@ -1,0 +1,26 @@
+/rubric and instructions
+PROJECT_EXECUTION_PLAN_FIGMA_INTEGRATION.md
+PROJECT_EXECUTION_PLAN.md
+
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+dist/
+client/dist/
+.vite/
+
+# Local environment files
+.env
+*.env
+!.env.example
+server/.env
+client/.env
+
+# Local caches and debug artifacts
+.cache/
+coverage/
+.dbg/
+
